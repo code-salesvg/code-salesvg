@@ -34,5 +34,5 @@
 ### 📊 Estatísticas do GitHub
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=code-salesvg&show_icons=true&theme=radical" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=code-salesvg&theme=radical" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=code-salesvg&theme=radical" height="165"/>
 </p>
