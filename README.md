@@ -15,7 +15,7 @@
 - 🛠️ Trabalho com desenvolvimento de aplicações web usando a plataforma Lovable
 - 🤖 Estudando fundamentos de IA: LLMs, tokens e como modelos geram respostas
 - 🏠 Também curto infraestrutura self-hosted (NAS, servidores)
-- 📫 Como me encontrar: *seu e-mail ou LinkedIn aqui*
+- 📫 Como me encontrar: *salesvg7@outlook.com ou www.linkedin.com/in/salesvg*
 
 ### 💻 Stack e Ferramentas
 <p align="left">
